@@ -1,0 +1,12 @@
+{
+  "extends": "@repo/config-eslint-ts/tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["dom", "ES2022"],
+    "jsx": "react-jsx",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "rootDir": "./src"
+  },
+  "include": ["src/**/*"]
+}
